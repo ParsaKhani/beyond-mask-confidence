@@ -2,8 +2,7 @@
 
 **Parsa Esmaeilkhani, Longin Jan Latecki** · Temple University
 
-> **Status:** this repository is being prepared. Code, trained checkpoints, and data will be released here together with the arXiv version of the paper.
-
+> **Paper:** [arXiv:2612.13964](https://arxiv.org/abs/2612.13964). Code, trained checkpoints, and data will be released in this repository.
 ## Overview
 
 Language-grounded segmentation models (and the tool-calling agents that use them) can return confidently wrong masks: the wrong object, a partial object, or a region that does not match the expression at all. Their own confidence scores often fail to flag these errors.
@@ -27,4 +26,4 @@ We propose an **independent multimodal auditor** that verifies a candidate mask 
 
 ## Citation
 
-A BibTeX entry will be added when the paper is available on arXiv.
+If you use this work, please cite the paper: https://arxiv.org/abs/2612.13964. A BibTeX entry will be added here.
